@@ -1,0 +1,6 @@
+.git
+.gitignore
+deploy.sh
+node_modules
+*.log
+.DS_Store

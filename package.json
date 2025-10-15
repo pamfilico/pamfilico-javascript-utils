@@ -1,0 +1,41 @@
+{
+  "name": "@pamfilico/javascript-utils",
+  "version": "1.0.0",
+  "description": "JavaScript utilities for component analysis and dead code management in React/Next.js projects",
+  "main": "index.js",
+  "bin": {
+    "component-usage-analyzer": "./bin/component-usage-analyzer.js",
+    "move-dead-components": "./bin/move-dead-components.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "release:patch": "node scripts/release.mjs"
+  },
+  "keywords": [
+    "react",
+    "nextjs",
+    "component-analysis",
+    "dead-code",
+    "code-quality",
+    "maintenance"
+  ],
+  "author": "Pamfilico",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pamfilico/pamfilico-javascript-utils.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "README.md",
+    "package.json"
+  ],
+  "dependencies": {}
+}
