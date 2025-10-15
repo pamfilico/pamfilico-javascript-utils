@@ -5,7 +5,8 @@
   "main": "index.js",
   "bin": {
     "component-usage-analyzer": "./bin/component-usage-analyzer.js",
-    "move-dead-components": "./bin/move-dead-components.js"
+    "move-dead-components": "./bin/move-dead-components.js",
+    "javascript-utils-init": "./bin/init.js"
   },
   "scripts": {
     "postinstall": "node scripts/postinstall.js",

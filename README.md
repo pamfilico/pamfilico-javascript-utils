@@ -14,7 +14,15 @@ JavaScript utilities for component analysis and dead code management in React/Ne
 npm install @pamfilico/javascript-utils
 ```
 
-The package will automatically add two npm scripts to your `package.json`:
+### Setup Scripts
+
+The package attempts to automatically add npm scripts during installation. If the automatic setup doesn't work (common with `--legacy-peer-deps`), run the init command:
+
+```bash
+npx javascript-utils-init
+```
+
+This will add two scripts to your `package.json`:
 
 ```json
 {
@@ -23,6 +31,11 @@ The package will automatically add two npm scripts to your `package.json`:
     "move-dead-components": "move-dead-components"
   }
 }
+```
+
+**Recommended installation command:**
+```bash
+npm install @pamfilico/javascript-utils && npx javascript-utils-init
 ```
 
 ## Usage
@@ -158,8 +171,19 @@ Make sure you're running the scripts from your project root and you have a `src/
 
 ### Scripts not added to package.json
 
-The postinstall script only runs during `npm install`. If you need to manually add them:
+The postinstall script may not run automatically when using `--legacy-peer-deps` or `--force` flags.
 
+**Solution 1: Run the init command**
+```bash
+npx javascript-utils-init
+```
+
+**Solution 2: Manually run postinstall**
+```bash
+node node_modules/@pamfilico/javascript-utils/scripts/postinstall.js
+```
+
+**Solution 3: Manually add scripts to package.json**
 ```json
 {
   "scripts": {
